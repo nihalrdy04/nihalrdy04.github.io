@@ -4,7 +4,7 @@ window.PORTFOLIO = {
   username: "nihalrdy04",
   linkedin: "https://www.linkedin.com/in/nihal-reddy-gaddam-92293625a/",
   // Optional: put your public-safe files in assets/ and enter their paths below.
-  photo: "",
+  photo: "assets/profile.png",
   resume: "",
   skills: {
     "Languages": ["Python", "Java", "JavaScript", "HTML", "CSS", "SQL"],
