@@ -5,7 +5,7 @@ window.PORTFOLIO = {
   linkedin: "https://www.linkedin.com/in/nihal-reddy-gaddam-92293625a/",
   // Optional: put your public-safe files in assets/ and enter their paths below.
   photo: "assets/profile.png",
-  resume: "",
+  resume: "assets/resume.pdf",
   skills: {
     "Languages": ["Python", "Java", "JavaScript", "HTML", "CSS", "SQL"],
     "Frontend & backend": ["React", "Node.js", "Express.js", "Flask", "FastAPI", "Django"],
